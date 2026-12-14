@@ -9,3 +9,5 @@ captures/from_user/
 captures/screen*.png
 captures/rt_*.png
 captures/preview_test.png
+# Character pieces written by scripts/build_character_q.py (225 MB, made again by the script)
+captures/character_q_*.json

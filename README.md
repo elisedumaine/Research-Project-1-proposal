@@ -24,6 +24,12 @@ and growing in one Unreal forest.
   - `lpk_rock` — pebble, boulder, slab, cliff, cluster, with chisel cuts and moss.
   - `lpk_lowpolify` — any imported model → cleaned, reduced, recolored in the kit's style.
   - `lpk_character` — a simple customizable player character.
+- **The Wanderers** (`scripts/build_character_q.py`, added after the deadline): 10 stylized
+  characters (5 silhouettes × woman/man) built from the Quaternius CC0 packs, with very
+  low-poly faces, hands floating off the wrists and floating hair. The script writes
+  `captures/character_q_<base>_<shape>.json` (not committed, 225 MB: run the script to
+  remake them), then `lowpoly_character_q.py` in the midterm repo bakes them in Unreal.
+  Earlier tries are in `scripts/dev/`, previews in `captures/quaternius_*.png`.
 - **Photo → 3D** (`scripts/photo_to_3d.py`): TripoSR runs locally on my GPU, then Low-Polify.
 - **Low-Poly Studio in Unreal** (midterm repo): a game-style panel with ◀ ▶ arrows,
   sliders and a live 3D preview. "Add to forest" bakes 6 variations into the
